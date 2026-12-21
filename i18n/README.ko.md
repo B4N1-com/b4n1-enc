@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../b4n1enc_presentation.png" alt="b4n1-enc — 파일 하나를 구문으로 봉인하고 어디서든 열기." width="100%" />
+  <img src="../b4n1enc_banner.png" alt="b4n1-enc — 파일 하나를 구문으로 봉인하고 어디서든 열기." width="100%" />
 </p>
 
 <div align="center">

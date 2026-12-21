@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../b4n1enc_presentation.png" alt="b4n1-enc — Sigilla un file con una frase e aprilo ovunque." width="100%" />
+  <img src="../b4n1enc_banner.png" alt="b4n1-enc — Sigilla un file con una frase e aprilo ovunque." width="100%" />
 </p>
 
 <div align="center">

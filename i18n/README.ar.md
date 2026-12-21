@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../b4n1enc_presentation.png" alt="b4n1-enc — اختم ملفًا بعبارة سرية وافتحه في أي مكان." width="100%" />
+  <img src="../b4n1enc_banner.png" alt="b4n1-enc — اختم ملفًا بعبارة سرية وافتحه في أي مكان." width="100%" />
 </p>
 
 <div align="center">
