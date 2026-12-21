@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../b4n1enc_banner.png" alt="b4n1-enc — Sella un fichero con una frase y ábrelo en cualquier máquina." width="100%" />
+  <img src="../b4n1enc_presentation.png" alt="b4n1-enc — Sella un fichero con una frase y ábrelo en cualquier máquina." width="100%" />
 </p>
 
 <div align="center">
