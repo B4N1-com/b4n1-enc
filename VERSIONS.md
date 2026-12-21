@@ -1,0 +1,19 @@
+# Release history — b4n1-enc
+
+The current release is **0.2.0**. Every language package on every channel
+carries the same version and downloads the prebuilt engine for its platform on
+first use, so nothing is compiled on the client machine.
+
+## 0.2.0 — 2026-12-21
+
+- First public release of the seven-language SDK family: Python, JavaScript,
+  Ruby, PHP, Java, C# and Go.
+- Sealed files are compressed before encryption (zstd), and a large file is
+  processed frame by frame so it never sits in memory.
+- Files written by the earlier format (v1) still open; new files use the v2
+  header.
+- Wrong passphrase, truncated file or edited frame is rejected with a typed
+  error.
+- Precompiled engine for Linux (x86_64, arm64, x86), macOS (x86_64, arm64) and
+  Windows (x86_64, x86), fetched from the GitHub release and verified by
+  SHA-256.

@@ -1,0 +1,31 @@
+{
+  "name": "b4n1-enc",
+  "version": "0.2.0",
+  "description": "Seal a file with a passphrase and open it anywhere: thin Node wrapper around the b4n1-enc binary.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "README.md",
+    "LICENSE",
+    "EULA.txt"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/smoke.js"
+  },
+  "keywords": [
+    "encryption",
+    "passphrase",
+    "argon2id",
+    "xchacha20",
+    "zstd",
+    "sovereign"
+  ],
+  "license": "BUSL-1.1",
+  "author": "Bani Montoya"
+}

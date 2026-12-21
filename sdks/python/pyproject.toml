@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b4n1-enc"
+version = "0.2.0"
+description = "Seal a file with a passphrase and open it anywhere: thin Python wrapper around the b4n1-enc binary."
+authors = [
+    {name = "Bani Montoya", email = "banimontoya@gmail.com"}
+]
+license = "BUSL-1.1"
+license-files = ["LICENSE*", "EULA*"]
+keywords = ["encryption", "passphrase", "argon2id", "xchacha20", "zstd", "sovereign"]
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+]
+
+[project.urls]
+Homepage = "https://b4n1.com"
+Repository = "https://github.com/B4N1-com/b4n1-enc"
+
+[project.scripts]
+b4n1enc = "b4n1enc.__main__:main"
+
+[tool.setuptools]
+packages = ["b4n1enc"]
+
+[tool.setuptools.package-data]
+"b4n1enc" = ["README.md"]

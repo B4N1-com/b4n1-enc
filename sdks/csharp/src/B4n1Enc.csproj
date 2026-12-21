@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>b4n1-enc</PackageId>
+    <Version>0.2.0</Version>
+    <Authors>Bani Montoya</Authors>
+    <Description>Seal a file with a passphrase and open it anywhere: thin .NET wrapper around the b4n1-enc binary.</Description>
+    <PackageLicenseFile>BUSL-1.1.txt</PackageLicenseFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>false</IncludeSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../BUSL-1.1.txt" Pack="true" PackagePath="/" />
+    <None Include="../EULA.txt" Pack="true" PackagePath="/" />
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>

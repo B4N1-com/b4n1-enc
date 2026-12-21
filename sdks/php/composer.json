@@ -1,0 +1,28 @@
+{
+  "name": "b4n1/b4n1-enc",
+  "description": "Seal a file with a passphrase and open it anywhere: thin PHP wrapper around the b4n1-enc binary.",
+  "type": "library",
+  "version": "0.2.0",
+  "license": "BUSL-1.1",
+  "authors": [
+    {
+      "name": "Bani Montoya"
+    }
+  ],
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "B4n1Enc\\": "src/"
+    }
+  },
+  "archive": {
+    "include": [
+      "src/",
+      "README.md",
+      "LICENSE",
+      "EULA.txt"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Proyecto propio a propósito: un Program.cs junto al .csproj del paquete
+         entra en el glob de la biblioteca que se publica en el registro. -->
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>B4n1Enc.Tests</AssemblyName>
+    <RootNamespace>B4n1Enc.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../src/B4n1Enc.csproj" />
+  </ItemGroup>
+
+</Project>
