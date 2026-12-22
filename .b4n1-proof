@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "project_hash": "33df7032fe8b7bd06f59d100edb5ab5f6610d0957aff167d9d3e2893a23f713d",
+  "identity_hash": "b4n1",
+  "device_dna": "local-dev",
+  "timestamp_utc": 1797917447,
+  "calendar_url": "https://alice.btc.calendar.opentimestamps.org",
+  "ots_receipt_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIM99wMv6Le9BvWdEA7bWrX2YQ0JV6/xZ9nT4ok6I/cT3wCAcqQPWTxPkuCPAg+pdM02NQG9WNUnz6iORFILisVEOMUsrgb8wJDxuUe9II8SD5426PetUaQVAeFZXXI+7Ah/yDVDtOcV58zvltuXo3DAjwEL0WpzniaUJ7J4ldmqq1oRAI8CCbhPrMw+MjN1/gYepqgIS750MDVzyC2doB2gAhumqx6wjxIIkHGw7sM+0D/Hv5PsJB8vfXd7DXk0CIZg4fnk3k9JA7CPEEayoLB/AIpjXnk7BAtdUAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+  "status": "CalendarPending"
+}
