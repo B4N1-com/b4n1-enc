@@ -18,7 +18,7 @@ const { spawnSync, execFileSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 
-const SDK_VERSION = '0.2.0';
+const SDK_VERSION = '0.2.1';
 
 const BINARIES = {
   'linux-x64': 'b4n1enc-linux-amd64',

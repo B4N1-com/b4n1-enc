@@ -20,7 +20,7 @@ import (
 )
 
 // Version is the SDK version; it tracks the engine release.
-const Version = "0.2.0"
+const Version = "0.2.1"
 
 // BinEnv is the environment variable that pins the engine binary.
 const BinEnv = "B4N1_ENC_BIN"

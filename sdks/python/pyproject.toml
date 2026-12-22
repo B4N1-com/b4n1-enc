@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "b4n1-enc"
-version = "0.2.0"
+version = "0.2.1"
 description = "Seal a file with a passphrase and open it anywhere: thin Python wrapper around the b4n1-enc binary."
 authors = [
     {name = "Bani Montoya", email = "banimontoya@gmail.com"}

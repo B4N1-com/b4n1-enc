@@ -24,7 +24,7 @@ require_once __DIR__ . '/Resolver.php';
 
 final class Client
 {
-    public const SDK_VERSION = '0.2.0';
+    public const SDK_VERSION = '0.2.1';
 
     private string $binary;
     private ?string $passphrase;

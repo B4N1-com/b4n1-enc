@@ -18,7 +18,7 @@ namespace B4n1Enc;
 public sealed class EncClient
 {
     /// <summary>SDK version; it tracks the engine release.</summary>
-    public const string SdkVersion = "0.2.0";
+    public const string SdkVersion = "0.2.1";
 
     private readonly string _binary;
     private readonly string? _passphrase;

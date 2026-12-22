@@ -2,7 +2,7 @@
   "name": "b4n1/b4n1-enc",
   "description": "Seal a file with a passphrase and open it anywhere: thin PHP wrapper around the b4n1-enc binary.",
   "type": "library",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "BUSL-1.1",
   "authors": [
     {

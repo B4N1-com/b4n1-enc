@@ -23,7 +23,7 @@ import java.util.List;
 public final class EncClient {
 
     /** SDK version; it tracks the engine release. */
-    public static final String SDK_VERSION = "0.2.0";
+    public static final String SDK_VERSION = "0.2.1";
 
     private final String binary;
     private final String passphrase;

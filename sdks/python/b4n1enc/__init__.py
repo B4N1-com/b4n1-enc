@@ -34,7 +34,7 @@ from .binary import (
     run,
 )
 
-SDK_VERSION = "0.2.0"
+SDK_VERSION = "0.2.1"
 
 __version__ = SDK_VERSION
 __author__ = "Bani Montoya"

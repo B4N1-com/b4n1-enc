@@ -1,8 +1,15 @@
 # Release history — b4n1-enc
 
-The current release is **0.2.0**. Every language package on every channel
+The current release is **0.2.1**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.2.1 — 2026-12-22
+
+- Unified offline licensing: the engine accepts licences signed with Ed25519
+  or ML-DSA (post-quantum) through the same key ring.
+- Added `license` commands to inspect the status and verify a licence.
+- Rebuilt engine binaries for all supported platforms.
 
 ## 0.2.0 — 2026-12-21
 

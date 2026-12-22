@@ -9,7 +9,7 @@ the `b4n1-enc` binary, fetched and verified on first use.
 <dependency>
   <groupId>com.b4n1</groupId>
   <artifactId>b4n1-enc</artifactId>
-  <version>0.2.0</version>
+  <version>0.2.1</version>
 </dependency>
 ```
 

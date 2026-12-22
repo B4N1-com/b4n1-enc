@@ -18,7 +18,7 @@ namespace B4n1Enc
     public static class Resolver
     {
         public const string Crate = "b4n1-enc";
-        public const string Version = "0.2.0";
+        public const string Version = "0.2.1";
         public const string BinEnv = "B4N1_ENC_BIN";
         public const string LegacyEnv = "B4N1ENC_BIN_PATH";
         public const string CacheEnv = "B4N1_ENC_CACHE_DIR";
