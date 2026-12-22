@@ -146,6 +146,18 @@ What to expect: the printed path is the resolved engine. The copy block above fi
 "$BIN" demo
 ```
 
+Real output from this machine (`b4n1 enc v0.2.1`, exit code `0`):
+
+```text
+1. se sella una carta de 4640 bytes        -> 179 bytes (1215 ms)
+2. compresión (flag en la cabecera)    -> zstd, más pequeño que el original (zstd ANTES de cifrar)
+3. ¿se lee el texto dentro?             -> no
+4. se abre con la misma frase          -> idéntica, byte a byte (1207 ms)
+5. se abre con una frase equivocada    -> rechazada
+
+demo: TODO OK (compression flag: zstd)
+```
+
 The manual ships inside the engine and works offline:
 
 ```bash
