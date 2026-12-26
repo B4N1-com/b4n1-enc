@@ -18,7 +18,7 @@ require "open3"
 require_relative "resolver"
 
 module B4n1Enc
-  SDK_VERSION = "0.2.1"
+  SDK_VERSION = "0.2.2"
 
   BINARIES = {
     ["linux", "x86_64"] => "b4n1enc-linux-amd64",

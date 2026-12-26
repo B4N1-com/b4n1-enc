@@ -1,8 +1,14 @@
 # Release history — b4n1-enc
 
-The current release is **0.2.1**. Every language package on every channel
+The current release is **0.2.2**. Every language package on every channel
 carries the same version and downloads the prebuilt engine for its platform on
 first use, so nothing is compiled on the client machine.
+
+## 0.2.2 — 2026-12-26
+
+- Engine binaries for all supported platforms are now published as single
+  self-contained files (no plugin folders beside them).
+- Wrapper version aligned across the seven language packages.
 
 ## 0.2.1 — 2026-12-22
 
