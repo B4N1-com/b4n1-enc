@@ -14,12 +14,9 @@
 [![PyPI](https://img.shields.io/pypi/v/b4n1-enc.svg)](https://pypi.org/project/b4n1-enc/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-enc.svg)](https://pypi.org/project/b4n1-enc/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-enc.svg)](https://pepy.tech/project/b4n1-enc)
-[![npm](https://img.shields.io/npm/v/b4n1-enc.svg)](https://www.npmjs.com/package/b4n1-enc)
-[![npm downloads](https://img.shields.io/npm/dm/b4n1-enc.svg)](https://www.npmjs.com/package/b4n1-enc)
 [![NuGet](https://img.shields.io/nuget/v/b4n1-enc.svg)](https://www.nuget.org/packages/b4n1-enc)
 [![NuGet downloads](https://img.shields.io/nuget/dt/b4n1-enc.svg)](https://www.nuget.org/packages/b4n1-enc)
 [![RubyGems](https://img.shields.io/gem/v/b4n1-enc.svg)](https://rubygems.org/gems/b4n1-enc)
-[![Packagist](https://img.shields.io/packagist/v/b4n1/b4n1-enc.svg)](https://packagist.org/packages/b4n1/b4n1-enc)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-enc/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-enc/sdks/go)
 
 > **📖 Full manual — [docs/manual.md](docs/manual.md)**
@@ -32,15 +29,14 @@
 
 | Registry | Language | Package | Command |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-enc` | `pip install b4n1-enc` |
-| **npm** | Node.js 18+ | `b4n1-enc` | `npm install b4n1-enc` |
+| **PyPI** | Python 3.8+ | `b4n1-enc` | `pip install b4n1-enc` |
 | **NuGet** | .NET / C# | `b4n1-enc` | `dotnet add package b4n1-enc` |
 | **RubyGems** | Ruby | `b4n1-enc` | `gem install b4n1-enc` |
-| **Packagist** | PHP 8.1+ | `b4n1/b4n1-enc` | `composer require b4n1/b4n1-enc` |
-| **Maven Central** | Java 11+ | `com.b4n1:b4n1-enc` | add the Maven dependency |
 | **Go** | Go 1.21+ | `b4n1-enc/sdks/go` | `go get github.com/B4N1-com/b4n1-enc/sdks/go` |
 
-All seven packages use the **same engine** (precompiled, no compiler needed). The SDKs are thin wrappers that spawn the engine for your platform. It is downloaded from the GitHub release on first use and verified against its `SHA256SUMS`.
+Every package uses the **same engine** (precompiled, no compiler needed). The SDKs are thin wrappers that spawn the engine for your platform. It is downloaded from the GitHub release on first use and verified against its `SHA256SUMS`.
+
+Not published yet: npm (`b4n1-enc`), Packagist (`b4n1/b4n1-enc`) and Maven Central (`com.b4n1:b4n1-enc`). The Go module has no version tag yet, so `go get` resolves to the latest commit.
 
 ---
 
@@ -88,6 +84,8 @@ The passphrase is never an argument: `/proc/<pid>/cmdline` is readable by every 
 | Platform | Architectures |
 |----------|---------------|
 | **Linux** | x86_64, arm64, x86 |
+| **macOS** | x86_64, arm64 |
+| **Windows** | x86_64, x86 |
 | **macOS** | x86_64, arm64 |
 | **Windows** | x86_64, x86 |
 
