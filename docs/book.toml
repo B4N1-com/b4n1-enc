@@ -1,0 +1,36 @@
+[book]
+title = "b4n1-enc — Seal One File with a Passphrase"
+description = "Seal one file with a passphrase and open it anywhere. One binary, no vault, no daemon, no network."
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "light"
+smart-punctuation = true
+mathjax-support = false
+git-repository-url = "https://github.com/B4N1-com/b4n1-enc"
+git-repository-icon = "fab-github"
+edit-url-template = "https://github.com/B4N1-com/b4n1-enc/edit/master/docs/src/{path}"
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.search]
+enable = true
+limit-results = 10
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 3
+boost-hierarchy = 2
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html.playground]
+runnable = false
+editable = false
